@@ -1,0 +1,6 @@
+(keymap-global-set "C-c s" (lambda () (interactive) (term "/bin/ksh")
+			     ))
+(keymap-global-set "C-c e" 'eshell)
+(keymap-global-set "C-c f" 'elfeed)
+(keymap-global-set "C-c c" 'compile)
+(provide 'keybind-settings)
